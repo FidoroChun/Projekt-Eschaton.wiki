@@ -16,4 +16,4 @@ MySQL-python 1.2.5
   
 **_[recommendation]_ Editor**  
 SciTE Editor  
-[scite362.zip](http://www.scintilla.org/scite362.zip)  
+[wscite362.zip](http://www.scintilla.org/wscite362.zip)  
